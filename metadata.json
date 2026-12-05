@@ -1,0 +1,6 @@
+{
+  "name": "BoardPulse — Board Examination Countdown",
+  "description": "Track upcoming board exams, practicals, admit cards, and syllabus progress with an adaptive daily study plan and live countdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
